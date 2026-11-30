@@ -1,0 +1,14 @@
+---
+title: "Laser Stabilization & RF Control for Trapped-Ion Experiments"
+description: "Closed-loop PI frequency locking (397 nm & 866 nm), AD9959 DDS interfacing, and Moku SPCM characterization."
+date: "2026-11-01"
+categories: [Quantum Optics, Hardware & Control, Trapped Ions]
+---
+
+## Laser Stabilization & Thermal Control
+- Built a wavemeter-monitored, Arduino-based proportional-integral (PI) feedback loop for frequency stabilization of **397 nm** and **866 nm** diode lasers[cite: 1].
+- Assembled and commissioned an in-house precision laser temperature controller[cite: 1].
+
+## RF Electronics & Photon Detection
+- Commissioned an acousto-optic deflector (AOD) radio-frequency driver and interfaced an **AD9959 DDS** evaluation board for multi-channel RF synthesis, alongside ongoing **Verilog / Altera Cyclone IV** FPGA control exploration[cite: 1, 2].
+- Characterized single-photon counting modules (SPCM) and analyzed detector pulse timing and photon correlations using **Moku** instrumentation[cite: 1]. 

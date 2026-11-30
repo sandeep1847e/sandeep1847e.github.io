@@ -1,0 +1,14 @@
+---
+title: "Graph & Hypergraph Neural Networks for Collider Event Classification"
+description: "LHC event classification for four-top-quark (tttt) and tWZ processes using PyTorch Geometric and HyPER."
+date: "2025-05-01"
+categories: [Collider ML, Graph Neural Networks]
+---
+
+## Overview
+During my M.Sc. at IIT Kanpur, I developed graph and hypergraph neural network workflows to separate rare Standard Model and BSM signatures from backgrounds in simulated LHC collisions (`MadGraph` $\rightarrow$ `PYTHIA` $\rightarrow$ `Delphes` $\rightarrow$ `ROOT`/`Uproot`)[cite: 1, 2].
+
+## Highlights
+- **Four-Top-Quark ($t\bar{t}t\bar{t}$) Classification:** Constructed a GNN pipeline distinguishing $t\bar{t}t\bar{t}$ signal from $t\bar{t}$ background, achieving a **ROC-AUC of 0.94**[cite: 1].
+- **$tWZ$ Hypergraph Classification:** Engineered jet, lepton, and $E_T^{\text{miss}}$ features and constructed angular-separation ($\Delta R$) edges and hyperedges trained via the **HyPER** framework[cite: 2].
+- **Exploratory Studies:** Investigated semi-visible-jet and dark-quark event classification[cite: 2].

@@ -1,0 +1,15 @@
+---
+title: "FringeNet: CNN-Based Interferometric Fringe-Orientation Estimation"
+description: "Deep learning for periodic angle estimation on 224×224 interferograms, outperforming FFT and Hough baselines."
+date: "2026-10-01"
+categories: [Optics + ML, Deep Learning, Computer Vision]
+---
+
+## Overview
+Designed a convolutional neural network (`FringeNet`) to estimate fringe orientation from $224 \times 224$ grayscale interferograms in optical setups[cite: 1].
+
+## Key Methodology & Results
+- **Periodicity Handling:** Represented fringe orientation using a continuous sine-cosine angular representation paired with a cosine-based loss function to eliminate boundary discontinuities[cite: 1].
+- **Benchmarking:** Evaluated against classical Fast Fourier Transform (FFT) and Hough-transform baselines[cite: 1].
+- **Performance:** Achieved a mean absolute angular error of approximately **$1.43^\circ$** on a synthetic test set of 1,000 images[cite: 1].
+- **Status:** Manuscript in preparation (*Sandeep Sharma, Amit Ghosh, and Sapam Ranjita Chanu, Cold Ion Trap Laboratory, IIT Kanpur*)[cite: 1, 2].

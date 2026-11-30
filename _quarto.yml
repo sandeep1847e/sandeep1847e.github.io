@@ -1,0 +1,34 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Sandeep Sharma"
+  site-url: "https://sandeep1847e.github.io"
+  description: "PhD Researcher in Quantum Optics, Trapped Ions, Laser Stabilization & Machine Learning at IIT Kanpur"
+  navbar:
+    background: dark
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research/index.qmd
+        text: Research
+      - href: cv.qmd
+        text: CV
+      - href: blog/index.qmd
+        text: Blog
+    right:
+      - icon: github
+        href: https://github.com/sandeep1847e
+      - icon: envelope
+        href: mailto:sandeeps23@iitk.ac.in
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    toc: true
+    code-fold: true
+    html-math-method: mathjax

@@ -1,0 +1,12 @@
+{
+  "listingMap": {
+    "blog\\index.qmd": [
+      "*.qmd",
+      "!index.qmd"
+    ],
+    "research\\index.qmd": [
+      "*.qmd",
+      "!index.qmd"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+---
+title: "Sandeep Sharma"
+subtitle: "PhD Researcher · Cold Ion Trap Laboratory, Department of Physics, IIT Kanpur"
+about:
+  template: trestles
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/sandeep1847e
+    - icon: envelope
+      text: Email
+      href: mailto:sandeeps23@iitk.ac.in
+---
+
+## About Me
+
+I am a PhD researcher in the **Cold Ion Trap Laboratory** at the **Indian Institute of Technology Kanpur**, working at the interface of experimental optics, quantum instrumentation, and machine learning[cite: 1]. 
+
+I build laser-frequency stabilization and RF control hardware for trapped-ion experiments alongside deep-learning models for optical signal analysis—such as CNN-based interferometric fringe-orientation estimation[cite: 1]. Previously, during my M.Sc. at IIT Kanpur, I developed graph and hypergraph neural network pipelines for collider event classification in high-energy physics[cite: 1].
+
+### Current Focus
+- **Optics & Laser Stabilization:** Wavemeter-based frequency monitoring, Arduino PI feedback stabilization, and temperature control for 397 nm and 866 nm laser systems[cite: 1, 2].
+- **RF & Quantum Hardware:** Acousto-optic deflector (AOD) RF drivers, AD9959 DDS multi-channel signal generation, FPGA-based DDS exploration, and Moku-based SPCM pulse/correlation characterization[cite: 1, 2].
+- **Machine Learning for Physics:** Deep learning for optical signal analysis (`FringeNet`), learned experimental control, and GNN/hypergraph neural networks[cite: 1, 2].
+
+### Outside the Lab
+Check out my [Blog](Blog/index.qmd) for lab notes, code snippets, electronics debugging logs, and random thoughts outside physics.

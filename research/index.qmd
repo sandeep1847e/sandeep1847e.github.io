@@ -1,0 +1,12 @@
+---
+title: "Research & Projects"
+subtitle: "Experimental quantum optics instrumentation, laser stabilization, and machine learning for physics."
+listing:
+  contents:
+    - "*.qmd"
+    - "!index.qmd"
+  sort: "date desc"
+  type: grid
+  categories: true
+page-layout: full
+---

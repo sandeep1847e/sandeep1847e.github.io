@@ -1,0 +1,8 @@
+---
+title: "Setting Up My Academic Site & Lab Notebook"
+description: "Kicking off a space for optics notes, code snippets, and non-physics musings."
+date: "2026-11-30"
+categories: [meta, lab-notes]
+---
+
+Welcome to my corner of the internet. Alongside my research pages on trapped-ion hardware and machine learning, I'll use this section for quick notes—whether that's debugging an SPI interface on a DDS board, testing a PyTorch loss function, or writing about random non-physics topics.

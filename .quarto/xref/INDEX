@@ -1,0 +1,47 @@
+{
+  "about.qmd": {
+    "about.html": "378bee1b"
+  },
+  "index.qmd": {
+    "index.html": "45bf355a"
+  },
+  "Blog/index.qmd": {
+    "index.html": "8a1e00c8"
+  },
+  "Research/index.qmd": {
+    "index.html": "2e76edd5"
+  },
+  "Blog/first-post.qmd": {
+    "first-post.html": "51a22ba6"
+  },
+  "cv.qmd": {
+    "cv.html": "4fe69fb0"
+  },
+  "Research/fringenet.qmd": {
+    "fringenet.html": "1c500a47"
+  },
+  "Research/hep-gnn.qmd": {
+    "hep-gnn.html": "387c4324"
+  },
+  "Research/ion-trap-hardware.qmd": {
+    "ion-trap-hardware.html": "29190c31"
+  },
+  "blog/first-post.qmd": {
+    "first-post.html": "abe36520"
+  },
+  "blog/index.qmd": {
+    "index.html": "48e314c6"
+  },
+  "research/fringenet.qmd": {
+    "fringenet.html": "7fff96f2"
+  },
+  "research/hep-gnn.qmd": {
+    "hep-gnn.html": "7ff0a07f"
+  },
+  "research/index.qmd": {
+    "index.html": "e8b11c24"
+  },
+  "research/ion-trap-hardware.qmd": {
+    "ion-trap-hardware.html": "71145672"
+  }
+}

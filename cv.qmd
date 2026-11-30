@@ -1,0 +1,49 @@
+---
+title: "Curriculum Vitae"
+toc: true
+---
+
+[Download PDF Version](Sandeep_Sharma_CV.pdf){.btn .btn-outline-primary .btn-sm}
+
+## Education
+- **Ph.D. in Physics** | Indian Institute of Technology Kanpur *(2025 – Present)*
+  - *Focus:* Machine learning for trapped-ion experiments, spanning optical signal analysis, experimental control, and instrumentation[cite: 1].
+- **M.Sc. in Physics** | Indian Institute of Technology Kanpur *(2023 – 2025)* — CPI: 8.13/10
+  - *Focus:* Machine-learning-based particle-event identification in high-energy physics[cite: 1].
+- **B.Sc. (Hons.) in Physics** | Ramjas College, University of Delhi *(2020 – 2023)* — CGPA: 8.68/10[cite: 1]
+
+---
+
+## Research Experience
+
+### PhD Researcher — Cold Ion Trap Laboratory
+*Department of Physics, IIT Kanpur | 2025 – Present*
+- Developing machine-learning approaches for analysis and control of trapped-ion experiments, including deep-learning-based optical signal analysis[cite: 1].
+- Set up wavemeter-based laser-frequency monitoring and built an Arduino-based proportional-integral (PI) feedback controller for laser frequency stabilization (supporting 397 nm and 866 nm lasers)[cite: 1].
+- Assembled and commissioned an in-house laser temperature controller[cite: 1].
+- Commissioned an acousto-optic deflector (AOD) RF driver and interfaced an AD9959 direct digital synthesizer (DDS) evaluation board for multi-channel RF generation[cite: 1].
+- Used Moku instrumentation to characterize single-photon counting modules (SPCM), analyze detector pulses, and perform timing and correlation measurements[cite: 1].
+
+### M.Sc. Research — Computational High-Energy Physics
+*Department of Physics, IIT Kanpur | 2023 – 2025*
+- Developed graph and hypergraph neural network pipelines for classifying simulated LHC events using MadGraph, PYTHIA, Delphes, ROOT, and Uproot[cite: 1].
+
+---
+
+## Manuscript in Preparation
+- **Comparison of Deep Learning and Classical Methods for Interferometric Fringe Orientation Estimation**
+  Sandeep Sharma, Amit Ghosh, and Sapam Ranjita Chanu. *Cold Ion Trap Laboratory, IIT Kanpur*[cite: 2].
+
+---
+
+## Technical Skills
+- **Programming:** Python, C/C++, Julia, Java, Verilog[cite: 2]
+- **Machine Learning:** PyTorch, PyTorch Geometric, scikit-learn (CNNs, GNNs, Hypergraph Neural Networks)[cite: 2]
+- **Scientific Computing:** NumPy, SciPy, pandas, Matplotlib, OpenCV, Jupyter[cite: 2]
+- **Instrumentation & Hardware:** Laser stabilization (397 nm, 866 nm), Arduino PI control, AD9959 DDS, AOD RF drivers, Moku, SPCM, Altera Cyclone IV FPGA (Quartus II, Icarus Verilog, GTKWave)[cite: 2]
+- **HEP & Dev Tools:** MadGraph, PYTHIA, Delphes, ROOT, Uproot, CERN SWAN, Git, $\LaTeX$[cite: 2]
+
+---
+
+## Academic Achievement
+- **IIT JAM Physics 2023:** All India Rank 193[cite: 2]
