@@ -1,47 +1,5 @@
 [
   {
-    "objectID": "cv.html",
-    "href": "cv.html",
-    "title": "Curriculum Vitae",
-    "section": "",
-    "text": "Download PDF Version"
-  },
-  {
-    "objectID": "cv.html#education",
-    "href": "cv.html#education",
-    "title": "Curriculum Vitae",
-    "section": "Education",
-    "text": "Education\n\nPh.D. in Physics | Indian Institute of Technology Kanpur (2025 – Present)\n\nFocus: Machine learning for trapped-ion experiments, spanning optical signal analysis, experimental control, and instrumentation[cite: 1].\n\nM.Sc. in Physics | Indian Institute of Technology Kanpur (2023 – 2025) — CPI: 8.13/10\n\nFocus: Machine-learning-based particle-event identification in high-energy physics[cite: 1].\n\nB.Sc. (Hons.) in Physics | Ramjas College, University of Delhi (2020 – 2023) — CGPA: 8.68/10[cite: 1]"
-  },
-  {
-    "objectID": "cv.html#research-experience",
-    "href": "cv.html#research-experience",
-    "title": "Curriculum Vitae",
-    "section": "Research Experience",
-    "text": "Research Experience\n\nPhD Researcher — Cold Ion Trap Laboratory\nDepartment of Physics, IIT Kanpur | 2025 – Present - Developing machine-learning approaches for analysis and control of trapped-ion experiments, including deep-learning-based optical signal analysis[cite: 1]. - Set up wavemeter-based laser-frequency monitoring and built an Arduino-based proportional-integral (PI) feedback controller for laser frequency stabilization (supporting 397 nm and 866 nm lasers)[cite: 1]. - Assembled and commissioned an in-house laser temperature controller[cite: 1]. - Commissioned an acousto-optic deflector (AOD) RF driver and interfaced an AD9959 direct digital synthesizer (DDS) evaluation board for multi-channel RF generation[cite: 1]. - Used Moku instrumentation to characterize single-photon counting modules (SPCM), analyze detector pulses, and perform timing and correlation measurements[cite: 1].\n\n\nM.Sc. Research — Computational High-Energy Physics\nDepartment of Physics, IIT Kanpur | 2023 – 2025 - Developed graph and hypergraph neural network pipelines for classifying simulated LHC events using MadGraph, PYTHIA, Delphes, ROOT, and Uproot[cite: 1]."
-  },
-  {
-    "objectID": "cv.html#manuscript-in-preparation",
-    "href": "cv.html#manuscript-in-preparation",
-    "title": "Curriculum Vitae",
-    "section": "Manuscript in Preparation",
-    "text": "Manuscript in Preparation\n\nComparison of Deep Learning and Classical Methods for Interferometric Fringe Orientation Estimation Sandeep Sharma, Amit Ghosh, and Sapam Ranjita Chanu. Cold Ion Trap Laboratory, IIT Kanpur[cite: 2]."
-  },
-  {
-    "objectID": "cv.html#technical-skills",
-    "href": "cv.html#technical-skills",
-    "title": "Curriculum Vitae",
-    "section": "Technical Skills",
-    "text": "Technical Skills\n\nProgramming: Python, C/C++, Julia, Java, Verilog[cite: 2]\nMachine Learning: PyTorch, PyTorch Geometric, scikit-learn (CNNs, GNNs, Hypergraph Neural Networks)[cite: 2]\nScientific Computing: NumPy, SciPy, pandas, Matplotlib, OpenCV, Jupyter[cite: 2]\nInstrumentation & Hardware: Laser stabilization (397 nm, 866 nm), Arduino PI control, AD9959 DDS, AOD RF drivers, Moku, SPCM, Altera Cyclone IV FPGA (Quartus II, Icarus Verilog, GTKWave)[cite: 2]\nHEP & Dev Tools: MadGraph, PYTHIA, Delphes, ROOT, Uproot, CERN SWAN, Git, \\(\\LaTeX\\)[cite: 2]"
-  },
-  {
-    "objectID": "cv.html#academic-achievement",
-    "href": "cv.html#academic-achievement",
-    "title": "Curriculum Vitae",
-    "section": "Academic Achievement",
-    "text": "Academic Achievement\n\nIIT JAM Physics 2023: All India Rank 193[cite: 2]"
-  },
-  {
     "objectID": "research/ion-trap-hardware.html",
     "href": "research/ion-trap-hardware.html",
     "title": "Laser Stabilization & RF Control for Trapped-Ion Experiments",
@@ -61,55 +19,6 @@
     "title": "Laser Stabilization & RF Control for Trapped-Ion Experiments",
     "section": "RF Electronics & Photon Detection",
     "text": "RF Electronics & Photon Detection\n\nCommissioned an acousto-optic deflector (AOD) radio-frequency driver and interfaced an AD9959 DDS evaluation board for multi-channel RF synthesis, alongside ongoing Verilog / Altera Cyclone IV FPGA control exploration[cite: 1, 2].\nCharacterized single-photon counting modules (SPCM) and analyzed detector pulse timing and photon correlations using Moku instrumentation[cite: 1]."
-  },
-  {
-    "objectID": "research/index.html",
-    "href": "research/index.html",
-    "title": "Research & Projects",
-    "section": "",
-    "text": "Laser Stabilization & RF Control for Trapped-Ion Experiments\n\n\n\nQuantum Optics\n\nHardware & Control\n\nTrapped Ions\n\n\n\nClosed-loop PI frequency locking (397 nm & 866 nm), AD9959 DDS interfacing, and Moku SPCM characterization.\n\n\n\n\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\n\nFringeNet: CNN-Based Interferometric Fringe-Orientation Estimation\n\n\n\nOptics + ML\n\nDeep Learning\n\nComputer Vision\n\n\n\nDeep learning for periodic angle estimation on 224×224 interferograms, outperforming FFT and Hough baselines.\n\n\n\n\n\n\nOct 1, 2026\n\n\n\n\n\n\n\n\n\n\n\nGraph & Hypergraph Neural Networks for Collider Event Classification\n\n\n\nCollider ML\n\nGraph Neural Networks\n\n\n\nLHC event classification for four-top-quark (tttt) and tWZ processes using PyTorch Geometric and HyPER.\n\n\n\n\n\n\nMay 1, 2025\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "blog/index.html",
-    "href": "blog/index.html",
-    "title": "Blog & Random Notes",
-    "section": "",
-    "text": "Setting Up My Academic Site & Lab Notebook\n\n\n\nmeta\n\nlab-notes\n\n\n\n\nKicking off a space for optics notes, code snippets, and non-physics musings.\n\n\n\n\n\n\nNov 30, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nSmall Notes on Machine Learning\n\n\n\nmachine-learning\n\nnotes\n\n\n\n\nWhy representations, symmetry, and inductive bias matter more than bigger models.\n\n\n\n\n\n\nNov 30, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Sandeep Sharma",
-    "section": "",
-    "text": "I am a PhD researcher in the Cold Ion Trap Laboratory at the Indian Institute of Technology Kanpur, working at the interface of experimental optics, quantum instrumentation, and machine learning[cite: 1].\nI build laser-frequency stabilization and RF control hardware for trapped-ion experiments alongside deep-learning models for optical signal analysis—such as CNN-based interferometric fringe-orientation estimation[cite: 1]. Previously, during my M.Sc. at IIT Kanpur, I developed graph and hypergraph neural network pipelines for collider event classification in high-energy physics[cite: 1].\n\n\n\nOptics & Laser Stabilization: Wavemeter-based frequency monitoring, Arduino PI feedback stabilization, and temperature control for 397 nm and 866 nm laser systems[cite: 1, 2].\nRF & Quantum Hardware: Acousto-optic deflector (AOD) RF drivers, AD9959 DDS multi-channel signal generation, FPGA-based DDS exploration, and Moku-based SPCM pulse/correlation characterization[cite: 1, 2].\nMachine Learning for Physics: Deep learning for optical signal analysis (FringeNet), learned experimental control, and GNN/hypergraph neural networks[cite: 1, 2].\n\n\n\n\nCheck out my Blog for lab notes, code snippets, electronics debugging logs, and random thoughts outside physics."
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Sandeep Sharma",
-    "section": "",
-    "text": "I am a PhD researcher in the Cold Ion Trap Laboratory at the Indian Institute of Technology Kanpur, working at the interface of experimental optics, quantum instrumentation, and machine learning[cite: 1].\nI build laser-frequency stabilization and RF control hardware for trapped-ion experiments alongside deep-learning models for optical signal analysis—such as CNN-based interferometric fringe-orientation estimation[cite: 1]. Previously, during my M.Sc. at IIT Kanpur, I developed graph and hypergraph neural network pipelines for collider event classification in high-energy physics[cite: 1].\n\n\n\nOptics & Laser Stabilization: Wavemeter-based frequency monitoring, Arduino PI feedback stabilization, and temperature control for 397 nm and 866 nm laser systems[cite: 1, 2].\nRF & Quantum Hardware: Acousto-optic deflector (AOD) RF drivers, AD9959 DDS multi-channel signal generation, FPGA-based DDS exploration, and Moku-based SPCM pulse/correlation characterization[cite: 1, 2].\nMachine Learning for Physics: Deep learning for optical signal analysis (FringeNet), learned experimental control, and GNN/hypergraph neural networks[cite: 1, 2].\n\n\n\n\nCheck out my Blog for lab notes, code snippets, electronics debugging logs, and random thoughts outside physics."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
-    "objectID": "blog/ml-notes.html",
-    "href": "blog/ml-notes.html",
-    "title": "Small Notes on Machine Learning",
-    "section": "",
-    "text": "When applying machine learning to physical systems or noisy experimental data, the biggest gains rarely come from stacking deeper layers—they come from choosing representations that respect the underlying structure of the data.\n\nRepresentation Over Brute Force\nA raw parameter space often hides simple symmetries. Periodic variables, for instance, wrap around at boundaries where standard Euclidean losses (\\(\\vert{}\\hat{y} - y\\vert{}^2\\)) break down. Mapping a cyclic quantity \\(\\theta\\) onto continuous coordinates:\n\\[\\mathbf{v}(\\theta) = \\begin{bmatrix} \\cos(2\\theta) \\\\ \\sin(2\\theta) \\end{bmatrix}\\]\nturns a discontinuous regression problem into a smooth geometric one before the network ever sees a training batch.\n\n\nThree Habits That Save Time\n\nCheck the baseline first: A simple linear model or analytical fit reveals immediately whether noise or data leakage is the real bottleneck.\nMatch the architecture to the topology: Grids belong in convolutions, sequences in recurrent or attention blocks, and relational events in graphs.\nValidate against physics: Even a low validation loss means little if predictions violate conservation laws or known boundary behavior.\n\n```python import numpy as np\ndef cyclic_encode(theta_rad): return np.stack([np.cos(2 * theta_rad), np.sin(2 * theta_rad)], axis=-1)"
-  },
-  {
-    "objectID": "blog/first-post.html",
-    "href": "blog/first-post.html",
-    "title": "Setting Up My Academic Site & Lab Notebook",
-    "section": "",
-    "text": "Welcome to my corner of the internet. Alongside my research pages on trapped-ion hardware and machine learning, I’ll use this section for quick notes—whether that’s debugging an SPI interface on a DDS board, testing a PyTorch loss function, or writing about random non-physics topics."
   },
   {
     "objectID": "research/hep-gnn.html",
@@ -133,6 +42,90 @@
     "text": "Highlights\n\nFour-Top-Quark (\\(t\\bar{t}t\\bar{t}\\)) Classification: Constructed a GNN pipeline distinguishing \\(t\\bar{t}t\\bar{t}\\) signal from \\(t\\bar{t}\\) background, achieving a ROC-AUC of 0.94[cite: 1].\n\\(tWZ\\) Hypergraph Classification: Engineered jet, lepton, and \\(E_T^{\\text{miss}}\\) features and constructed angular-separation (\\(\\Delta R\\)) edges and hyperedges trained via the HyPER framework[cite: 2].\nExploratory Studies: Investigated semi-visible-jet and dark-quark event classification[cite: 2]."
   },
   {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Sandeep Sharma",
+    "section": "",
+    "text": "I am a PhD researcher in the Cold Ion Trap Laboratory at the Indian Institute of Technology Kanpur, working at the interface of experimental optics, quantum instrumentation, and machine learning.\nI build laser-frequency stabilization and RF control hardware for trapped-ion experiments alongside deep-learning models for optical signal analysis—such as CNN-based interferometric fringe-orientation estimation. Previously, during my M.Sc. at IIT Kanpur, I developed graph and hypergraph neural network pipelines for collider event classification in high-energy physics.\n\n\n\nOptics & Laser Stabilization: Wavemeter-based frequency monitoring, Arduino PI feedback stabilization, and temperature control for 397 nm and 866 nm laser systems.\nRF & Quantum Hardware: Acousto-optic deflector (AOD) RF drivers, AD9959 DDS multi-channel signal generation, FPGA-based DDS exploration, and Moku-based SPCM pulse/correlation characterization.\nMachine Learning for Physics: Deep learning for optical signal analysis (FringeNet), learned experimental control, and GNN/hypergraph neural networks.\n\n\n\n\nCheck out my Blog for lab notes, code snippets, electronics debugging logs, and random thoughts outside physics."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Sandeep Sharma",
+    "section": "",
+    "text": "I am a PhD researcher in the Cold Ion Trap Laboratory at the Indian Institute of Technology Kanpur, working at the interface of experimental optics, quantum instrumentation, and machine learning.\nI build laser-frequency stabilization and RF control hardware for trapped-ion experiments alongside deep-learning models for optical signal analysis—such as CNN-based interferometric fringe-orientation estimation. Previously, during my M.Sc. at IIT Kanpur, I developed graph and hypergraph neural network pipelines for collider event classification in high-energy physics.\n\n\n\nOptics & Laser Stabilization: Wavemeter-based frequency monitoring, Arduino PI feedback stabilization, and temperature control for 397 nm and 866 nm laser systems.\nRF & Quantum Hardware: Acousto-optic deflector (AOD) RF drivers, AD9959 DDS multi-channel signal generation, FPGA-based DDS exploration, and Moku-based SPCM pulse/correlation characterization.\nMachine Learning for Physics: Deep learning for optical signal analysis (FringeNet), learned experimental control, and GNN/hypergraph neural networks.\n\n\n\n\nCheck out my Blog for lab notes, code snippets, electronics debugging logs, and random thoughts outside physics."
+  },
+  {
+    "objectID": "blog/ml-notes.html",
+    "href": "blog/ml-notes.html",
+    "title": "Small Notes on Machine Learning",
+    "section": "",
+    "text": "When applying machine learning to physical systems or noisy experimental data, the biggest gains rarely come from stacking deeper layers—they come from choosing representations that respect the underlying structure of the data.\n\nRepresentation Over Brute Force\nA raw parameter space often hides simple symmetries. Periodic variables, for instance, wrap around at boundaries where standard Euclidean losses (\\(\\vert{}\\hat{y} - y\\vert{}^2\\)) break down. Mapping a cyclic quantity \\(\\theta\\) onto continuous coordinates:\n\\[\\mathbf{v}(\\theta) = \\begin{bmatrix} \\cos(2\\theta) \\\\ \\sin(2\\theta) \\end{bmatrix}\\]\nturns a discontinuous regression problem into a smooth geometric one before the network ever sees a training batch.\n\n\nThree Habits That Save Time\n\nCheck the baseline first: A simple linear model or analytical fit reveals immediately whether noise or data leakage is the real bottleneck.\nMatch the architecture to the topology: Grids belong in convolutions, sequences in recurrent or attention blocks, and relational events in graphs.\nValidate against physics: Even a low validation loss means little if predictions violate conservation laws or known boundary behavior.\n\n```python import numpy as np\ndef cyclic_encode(theta_rad): return np.stack([np.cos(2 * theta_rad), np.sin(2 * theta_rad)], axis=-1)"
+  },
+  {
+    "objectID": "blog/first-post.html",
+    "href": "blog/first-post.html",
+    "title": "Setting Up My Academic Site & Lab Notebook",
+    "section": "",
+    "text": "Welcome to my corner of the internet. Alongside my research pages on trapped-ion hardware and machine learning, I’ll use this section for quick notes—whether that’s debugging an SPI interface on a DDS board, testing a PyTorch loss function, or writing about random non-physics topics."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "blog/index.html",
+    "href": "blog/index.html",
+    "title": "Blog & Random Notes",
+    "section": "",
+    "text": "Setting Up My Academic Site & Lab Notebook\n\n\n\nmeta\n\nlab-notes\n\n\n\n\nKicking off a space for optics notes, code snippets, and non-physics musings.\n\n\n\n\n\n\nNov 30, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nSmall Notes on Machine Learning\n\n\n\nmachine-learning\n\nnotes\n\n\n\n\nWhy representations, symmetry, and inductive bias matter more than bigger models.\n\n\n\n\n\n\nNov 30, 2026\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Download PDF Version"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\n\nPh.D. in Physics | Indian Institute of Technology Kanpur (2025 – Present)\n\nFocus: Machine learning for trapped-ion experiments, spanning optical signal analysis, experimental control, and instrumentation.\n\nM.Sc. in Physics | Indian Institute of Technology Kanpur (2023 – 2025) — CPI: 8.13/10\n\nFocus: Machine-learning-based particle-event identification in high-energy physics.\n\nB.Sc. (Hons.) in Physics | Ramjas College, University of Delhi (2020 – 2023) — CGPA: 8.68/10"
+  },
+  {
+    "objectID": "cv.html#research-experience",
+    "href": "cv.html#research-experience",
+    "title": "Curriculum Vitae",
+    "section": "Research Experience",
+    "text": "Research Experience\n\nPhD Researcher — Cold Ion Trap Laboratory\nDepartment of Physics, IIT Kanpur | 2025 – Present - Developing machine-learning approaches for analysis and control of trapped-ion experiments, including deep-learning-based optical signal analysis. - Set up wavemeter-based laser-frequency monitoring and built an Arduino-based proportional-integral (PI) feedback controller for laser frequency stabilization (supporting 397 nm and 866 nm lasers). - Assembled and commissioned an in-house laser temperature controller. - Commissioned an acousto-optic deflector (AOD) RF driver and interfaced an AD9959 direct digital synthesizer (DDS) evaluation board for multi-channel RF generation. - Used Moku instrumentation to characterize single-photon counting modules (SPCM), analyze detector pulses, and perform timing and correlation measurements.\n\n\nM.Sc. Research — Computational High-Energy Physics\nDepartment of Physics, IIT Kanpur | 2023 – 2025 - Developed graph and hypergraph neural network pipelines for classifying simulated LHC events using MadGraph, PYTHIA, Delphes, ROOT, and Uproot."
+  },
+  {
+    "objectID": "cv.html#manuscript-in-preparation",
+    "href": "cv.html#manuscript-in-preparation",
+    "title": "Curriculum Vitae",
+    "section": "Manuscript in Preparation",
+    "text": "Manuscript in Preparation\n\nComparison of Deep Learning and Classical Methods for Interferometric Fringe Orientation Estimation Sandeep Sharma, Amit Ghosh, and Sapam Ranjita Chanu. Cold Ion Trap Laboratory, IIT Kanpur."
+  },
+  {
+    "objectID": "cv.html#technical-skills",
+    "href": "cv.html#technical-skills",
+    "title": "Curriculum Vitae",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nProgramming: Python, C/C++, Julia, Java, Verilog\nMachine Learning: PyTorch, PyTorch Geometric, scikit-learn (CNNs, GNNs, Hypergraph Neural Networks)\nScientific Computing: NumPy, SciPy, pandas, Matplotlib, OpenCV, Jupyter\nInstrumentation & Hardware: Laser stabilization (397 nm, 866 nm), Arduino PI control, AD9959 DDS, AOD RF drivers, Moku, SPCM, Altera Cyclone IV FPGA (Quartus II, Icarus Verilog, GTKWave)\nHEP & Dev Tools: MadGraph, PYTHIA, Delphes, ROOT, Uproot, CERN SWAN, Git, \\(\\LaTeX\\)"
+  },
+  {
+    "objectID": "cv.html#academic-achievement",
+    "href": "cv.html#academic-achievement",
+    "title": "Curriculum Vitae",
+    "section": "Academic Achievement",
+    "text": "Academic Achievement\n\nIIT JAM Physics 2023: All India Rank 193"
+  },
+  {
     "objectID": "research/fringenet.html",
     "href": "research/fringenet.html",
     "title": "FringeNet: CNN-Based Interferometric Fringe-Orientation Estimation",
@@ -152,5 +145,12 @@
     "title": "FringeNet: CNN-Based Interferometric Fringe-Orientation Estimation",
     "section": "Key Methodology & Results",
     "text": "Key Methodology & Results\n\nPeriodicity Handling: Represented fringe orientation using a continuous sine-cosine angular representation paired with a cosine-based loss function to eliminate boundary discontinuities[cite: 1].\nBenchmarking: Evaluated against classical Fast Fourier Transform (FFT) and Hough-transform baselines[cite: 1].\nPerformance: Achieved a mean absolute angular error of approximately \\(1.43^\\circ\\) on a synthetic test set of 1,000 images[cite: 1].\nStatus: Manuscript in preparation (Sandeep Sharma, Amit Ghosh, and Sapam Ranjita Chanu, Cold Ion Trap Laboratory, IIT Kanpur)[cite: 1, 2]."
+  },
+  {
+    "objectID": "research/index.html",
+    "href": "research/index.html",
+    "title": "Research & Projects",
+    "section": "",
+    "text": "Laser Stabilization & RF Control for Trapped-Ion Experiments\n\n\n\nQuantum Optics\n\nHardware & Control\n\nTrapped Ions\n\n\n\nClosed-loop PI frequency locking (397 nm & 866 nm), AD9959 DDS interfacing, and Moku SPCM characterization.\n\n\n\n\n\n\nNov 1, 2026\n\n\n\n\n\n\n\n\n\n\n\nFringeNet: CNN-Based Interferometric Fringe-Orientation Estimation\n\n\n\nOptics + ML\n\nDeep Learning\n\nComputer Vision\n\n\n\nDeep learning for periodic angle estimation on 224×224 interferograms, outperforming FFT and Hough baselines.\n\n\n\n\n\n\nOct 1, 2026\n\n\n\n\n\n\n\n\n\n\n\nGraph & Hypergraph Neural Networks for Collider Event Classification\n\n\n\nCollider ML\n\nGraph Neural Networks\n\n\n\nLHC event classification for four-top-quark (tttt) and tWZ processes using PyTorch Geometric and HyPER.\n\n\n\n\n\n\nMay 1, 2025\n\n\n\n\n\n\nNo matching items"
   }
 ]

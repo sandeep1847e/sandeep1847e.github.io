@@ -10,7 +10,7 @@
 <atom:link href="https://sandeep1847e.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>PhD Researcher in Quantum Optics, Trapped Ions, Laser Stabilization &amp; Machine Learning at IIT Kanpur</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 18:30:00 GMT</lastBuildDate>
 <item>
   <title>Setting Up My Academic Site &amp; Lab Notebook</title>
   <link>https://sandeep1847e.github.io/blog/first-post.html</link>
@@ -28,7 +28,7 @@
   <category>meta</category>
   <category>lab-notes</category>
   <guid>https://sandeep1847e.github.io/blog/first-post.html</guid>
-  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+  <pubDate>Sun, 29 Nov 2026 18:30:00 GMT</pubDate>
 </item>
 <item>
   <title>Small Notes on Machine Learning</title>
@@ -63,7 +63,7 @@
   <category>machine-learning</category>
   <category>notes</category>
   <guid>https://sandeep1847e.github.io/blog/ml-notes.html</guid>
-  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+  <pubDate>Sun, 29 Nov 2026 18:30:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

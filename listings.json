@@ -1,17 +1,17 @@
 [
   {
+    "listing": "/blog/index.html",
+    "items": [
+      "/blog/first-post.html",
+      "/blog/ml-notes.html"
+    ]
+  },
+  {
     "listing": "/research/index.html",
     "items": [
       "/research/ion-trap-hardware.html",
       "/research/fringenet.html",
       "/research/hep-gnn.html"
-    ]
-  },
-  {
-    "listing": "/blog/index.html",
-    "items": [
-      "/blog/first-post.html",
-      "/blog/ml-notes.html"
     ]
   }
 ]
