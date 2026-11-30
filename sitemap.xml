@@ -1,39 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://sandeep1847e.github.io/research/ion-trap-hardware.html</loc>
-    <lastmod>2026-11-30T12:09:03.461Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sandeep1847e.github.io/research/hep-gnn.html</loc>
-    <lastmod>2026-11-30T12:09:03.460Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sandeep1847e.github.io/index.html</loc>
-    <lastmod>2026-11-30T12:09:03.459Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sandeep1847e.github.io/blog/index.html</loc>
-    <lastmod>2026-11-30T12:09:03.458Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sandeep1847e.github.io/about.html</loc>
-    <lastmod>2026-11-30T12:09:03.458Z</lastmod>
-  </url>
-  <url>
-    <loc>https://sandeep1847e.github.io/blog/first-post.html</loc>
-    <lastmod>2026-11-30T12:09:03.458Z</lastmod>
-  </url>
-  <url>
     <loc>https://sandeep1847e.github.io/cv.html</loc>
-    <lastmod>2026-11-30T12:09:03.459Z</lastmod>
+    <lastmod>2026-11-30T12:37:24.133Z</lastmod>
   </url>
   <url>
-    <loc>https://sandeep1847e.github.io/research/fringenet.html</loc>
-    <lastmod>2026-11-30T12:09:03.460Z</lastmod>
+    <loc>https://sandeep1847e.github.io/research/ion-trap-hardware.html</loc>
+    <lastmod>2026-11-30T12:37:24.133Z</lastmod>
   </url>
   <url>
     <loc>https://sandeep1847e.github.io/research/index.html</loc>
-    <lastmod>2026-11-30T12:09:03.460Z</lastmod>
+    <lastmod>2026-11-30T12:37:24.133Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sandeep1847e.github.io/blog/index.html</loc>
+    <lastmod>2026-11-30T12:37:24.133Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sandeep1847e.github.io/index.html</loc>
+    <lastmod>2026-11-30T12:37:24.133Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sandeep1847e.github.io/about.html</loc>
+    <lastmod>2026-11-30T12:37:24.132Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sandeep1847e.github.io/blog/ml-notes.html</loc>
+    <lastmod>2026-11-30T12:37:24.133Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sandeep1847e.github.io/blog/first-post.html</loc>
+    <lastmod>2026-11-30T12:37:24.132Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sandeep1847e.github.io/research/hep-gnn.html</loc>
+    <lastmod>2026-11-30T12:37:24.133Z</lastmod>
+  </url>
+  <url>
+    <loc>https://sandeep1847e.github.io/research/fringenet.html</loc>
+    <lastmod>2026-11-30T12:37:24.133Z</lastmod>
   </url>
 </urlset>

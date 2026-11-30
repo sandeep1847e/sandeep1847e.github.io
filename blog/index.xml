@@ -10,7 +10,7 @@
 <atom:link href="https://sandeep1847e.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>PhD Researcher in Quantum Optics, Trapped Ions, Laser Stabilization &amp; Machine Learning at IIT Kanpur</description>
 <generator>quarto-1.11.9</generator>
-<lastBuildDate>Sun, 29 Nov 2026 18:30:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Setting Up My Academic Site &amp; Lab Notebook</title>
   <link>https://sandeep1847e.github.io/blog/first-post.html</link>
@@ -28,7 +28,42 @@
   <category>meta</category>
   <category>lab-notes</category>
   <guid>https://sandeep1847e.github.io/blog/first-post.html</guid>
-  <pubDate>Sun, 29 Nov 2026 18:30:00 GMT</pubDate>
+  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Small Notes on Machine Learning</title>
+  <link>https://sandeep1847e.github.io/blog/ml-notes.html</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>When applying machine learning to physical systems or noisy experimental data, the biggest gains rarely come from stacking deeper layers—they come from choosing representations that respect the underlying structure of the data.</p>
+<section id="representation-over-brute-force" class="level3">
+<h3 class="anchored" data-anchor-id="representation-over-brute-force">Representation Over Brute Force</h3>
+<p>A raw parameter space often hides simple symmetries. Periodic variables, for instance, wrap around at boundaries where standard Euclidean losses (<img src="https://latex.codecogs.com/png.latex?%5Cvert%7B%7D%5Chat%7By%7D%20-%20y%5Cvert%7B%7D%5E2">) break down. Mapping a cyclic quantity <img src="https://latex.codecogs.com/png.latex?%5Ctheta"> onto continuous coordinates:</p>
+<p><img src="https://latex.codecogs.com/png.latex?%5Cmathbf%7Bv%7D(%5Ctheta)%20=%20%5Cbegin%7Bbmatrix%7D%20%5Ccos(2%5Ctheta)%20%5C%5C%20%5Csin(2%5Ctheta)%20%5Cend%7Bbmatrix%7D"></p>
+<p>turns a discontinuous regression problem into a smooth geometric one before the network ever sees a training batch.</p>
+</section>
+<section id="three-habits-that-save-time" class="level3">
+<h3 class="anchored" data-anchor-id="three-habits-that-save-time">Three Habits That Save Time</h3>
+<ul>
+<li><strong>Check the baseline first:</strong> A simple linear model or analytical fit reveals immediately whether noise or data leakage is the real bottleneck.</li>
+<li><strong>Match the architecture to the topology:</strong> Grids belong in convolutions, sequences in recurrent or attention blocks, and relational events in graphs.</li>
+<li><strong>Validate against physics:</strong> Even a low validation loss means little if predictions violate conservation laws or known boundary behavior.</li>
+</ul>
+<p>```python import numpy as np</p>
+<p>def cyclic_encode(theta_rad): return np.stack([np.cos(2 * theta_rad), np.sin(2 * theta_rad)], axis=-1)</p>
+
+
+</section>
+
+ ]]></description>
+  <category>machine-learning</category>
+  <category>notes</category>
+  <guid>https://sandeep1847e.github.io/blog/ml-notes.html</guid>
+  <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
